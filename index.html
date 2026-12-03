@@ -63,88 +63,95 @@
   footer { text-align:center; color:var(--muted); font-size:.85rem; padding:44px 20px 40px; margin-top:48px; border-top:1px solid var(--line); }
   footer details { max-width:900px; margin:10px auto 0; text-align:left; }
   @media (max-width:760px) { .links { display:none; } .contact { grid-template-columns:1fr; } .lang { margin-left:auto; } }
-  body.uz [data-l="ru"], body.ru [data-l="uz"] { display:none !important; }
+  body.uz [data-l="ru"], body.uz [data-l="en"], body.ru [data-l="uz"], body.ru [data-l="en"], body.en [data-l="uz"], body.en [data-l="ru"] { display:none !important; }
 </style>
 </head>
 <body class="uz">
 <nav><div class="nav-in">
   <a class="logo" href="#"><i></i>Auren&nbsp;<b>Tour</b></a>
   <div class="links">
-    <a href="#yonalish"><span data-l="uz">Yo'nalishlar</span><span data-l="ru">Направления</span></a>
-    <a href="#nega"><span data-l="uz">Nega biz</span><span data-l="ru">Почему мы</span></a>
-    <a href="#aloqa"><span data-l="uz">Aloqa</span><span data-l="ru">Контакты</span></a>
+    <a href="#yonalish"><span data-l="uz">Yo'nalishlar</span><span data-l="ru">Направления</span><span data-l="en">Destinations</span></a>
+    <a href="#nega"><span data-l="uz">Nega biz</span><span data-l="ru">Почему мы</span><span data-l="en">Why us</span></a>
+    <a href="#aloqa"><span data-l="uz">Aloqa</span><span data-l="ru">Контакты</span><span data-l="en">Contacts</span></a>
   </div>
-  <div class="lang"><button id="b-uz" class="on" onclick="L('uz')">O'zb</button><button id="b-ru" onclick="L('ru')">Рус</button></div>
+  <div class="lang"><button id="b-uz" class="on" onclick="L('uz')">O'zb</button><button id="b-ru" onclick="L('ru')">Рус</button><button id="b-en" onclick="L('en')">Eng</button></div>
 </div></nav>
 
 <header>
   <h1 data-l="uz">Dunyoning eng go'zal joylariga — Toshkentdan</h1>
   <h1 data-l="ru">В самые красивые места мира — из Ташкента</h1>
+  <h1 data-l="en">To the world's most beautiful places — from Tashkent</h1>
   <p data-l="uz">Tur paketlar ishonchli turoperatorlardan: aviachipta, mehmonxona, transfer va sug'urta bir joyda.</p>
   <p data-l="ru">Турпакеты от надёжных туроператоров: авиабилет, отель, трансфер и страховка в одном.</p>
+  <p data-l="en">Tour packages from trusted tour operators: flights, hotel, transfer and insurance in one.</p>
   <div class="btns">
     <a class="btn btn-w" href="tel:+998993706040">+998 99 370 60 40</a>
-    <a class="btn btn-g" href="#yonalish"><span data-l="uz">Yo'nalishlarni ko'rish</span><span data-l="ru">Смотреть направления</span></a>
+    <a class="btn btn-g" href="#yonalish"><span data-l="uz">Yo'nalishlarni ko'rish</span><span data-l="ru">Смотреть направления</span><span data-l="en">See destinations</span></a>
   </div>
 </header>
 
 <section id="yonalish">
-  <h2 data-l="uz">Yo'nalishlar</h2><h2 data-l="ru">Направления</h2>
+  <h2 data-l="uz">Yo'nalishlar</h2><h2 data-l="ru">Направления</h2><h2 data-l="en">Destinations</h2>
   <p class="sub" data-l="uz">Dengiz, orollar va katta shaharlar — har bir mavsumga mos tur.</p>
   <p class="sub" data-l="ru">Море, острова и большие города — тур на любой сезон.</p>
+  <p class="sub" data-l="en">Sea, islands and big cities — a tour for every season.</p>
   <div class="grid">
-    <div class="card" style="background-image:url(img/phuket.jpg)"><div><b data-l="uz">Tailand · Phuket</b><b data-l="ru">Таиланд · Пхукет</b><span data-l="uz">Kata, Patong, Karon</span><span data-l="ru">Ката, Патонг, Карон</span></div></div>
-    <div class="card" style="background-image:url(img/samui.jpg)"><div><b data-l="uz">Tailand · Samui</b><b data-l="ru">Таиланд · Самуи</b><span data-l="uz">Pattaya, Bangkok ham</span><span data-l="ru">а также Паттайя, Бангкок</span></div></div>
-    <div class="card" style="background-image:url(img/maldives.jpg)"><div><b data-l="uz">Maldiv orollari</b><b data-l="ru">Мальдивы</b><span data-l="uz">Suv ustidagi villalar</span><span data-l="ru">Виллы на воде</span></div></div>
-    <div class="card" style="background-image:url(img/dubai.jpg)"><div><b data-l="uz">BAA · Dubay</b><b data-l="ru">ОАЭ · Дубай</b><span data-l="uz">Dubay, Abu-Dabi</span><span data-l="ru">Дубай, Абу-Даби</span></div></div>
-    <div class="card" style="background-image:url(img/antalya.jpg)"><div><b data-l="uz">Turkiya · Antaliya</b><b data-l="ru">Турция · Анталья</b><span data-l="uz">Kemer, Alanya, Belek</span><span data-l="ru">Кемер, Аланья, Белек</span></div></div>
-    <div class="card" style="background-image:url(img/istanbul.jpg)"><div><b data-l="uz">Turkiya · Istanbul</b><b data-l="ru">Турция · Стамбул</b><span data-l="uz">Shahar turlari</span><span data-l="ru">Городские туры</span></div></div>
-    <div class="card" style="background-image:url(img/sharm.jpg)"><div><b data-l="uz">Misr · Sharm-ash-Shayx</b><b data-l="ru">Египет · Шарм-эль-Шейх</b><span data-l="uz">Hurg'ada ham</span><span data-l="ru">а также Хургада</span></div></div>
-    <div class="card" style="background-image:url(img/kl.jpg)"><div><b data-l="uz">Malayziya</b><b data-l="ru">Малайзия</b><span data-l="uz">Kuala-Lumpur, Langkavi</span><span data-l="ru">Куала-Лумпур, Лангкави</span></div></div>
-    <div class="card" style="background-image:url(img/halong.jpg)"><div><b data-l="uz">Vyetnam</b><b data-l="ru">Вьетнам</b><span data-l="uz">Halong, Nyachang, Fukuok</span><span data-l="ru">Халонг, Нячанг, Фукуок</span></div></div>
+    <div class="card" style="background-image:url(img/phuket.jpg)"><div><b data-l="uz">Tailand · Phuket</b><b data-l="ru">Таиланд · Пхукет</b><b data-l="en">Thailand · Phuket</b><span data-l="uz">Kata, Patong, Karon</span><span data-l="ru">Ката, Патонг, Карон</span><span data-l="en">Kata, Patong, Karon</span></div></div>
+    <div class="card" style="background-image:url(img/samui.jpg)"><div><b data-l="uz">Tailand · Samui</b><b data-l="ru">Таиланд · Самуи</b><b data-l="en">Thailand · Samui</b><span data-l="uz">Pattaya, Bangkok ham</span><span data-l="ru">а также Паттайя, Бангкок</span><span data-l="en">also Pattaya, Bangkok</span></div></div>
+    <div class="card" style="background-image:url(img/maldives.jpg)"><div><b data-l="uz">Maldiv orollari</b><b data-l="ru">Мальдивы</b><b data-l="en">Maldives</b><span data-l="uz">Suv ustidagi villalar</span><span data-l="ru">Виллы на воде</span><span data-l="en">Overwater villas</span></div></div>
+    <div class="card" style="background-image:url(img/dubai.jpg)"><div><b data-l="uz">BAA · Dubay</b><b data-l="ru">ОАЭ · Дубай</b><b data-l="en">UAE · Dubai</b><span data-l="uz">Dubay, Abu-Dabi</span><span data-l="ru">Дубай, Абу-Даби</span><span data-l="en">Dubai, Abu Dhabi</span></div></div>
+    <div class="card" style="background-image:url(img/antalya.jpg)"><div><b data-l="uz">Turkiya · Antaliya</b><b data-l="ru">Турция · Анталья</b><b data-l="en">Türkiye · Antalya</b><span data-l="uz">Kemer, Alanya, Belek</span><span data-l="ru">Кемер, Аланья, Белек</span><span data-l="en">Kemer, Alanya, Belek</span></div></div>
+    <div class="card" style="background-image:url(img/istanbul.jpg)"><div><b data-l="uz">Turkiya · Istanbul</b><b data-l="ru">Турция · Стамбул</b><b data-l="en">Türkiye · Istanbul</b><span data-l="uz">Shahar turlari</span><span data-l="ru">Городские туры</span><span data-l="en">City tours</span></div></div>
+    <div class="card" style="background-image:url(img/sharm.jpg)"><div><b data-l="uz">Misr · Sharm-ash-Shayx</b><b data-l="ru">Египет · Шарм-эль-Шейх</b><b data-l="en">Egypt · Sharm El Sheikh</b><span data-l="uz">Hurg'ada ham</span><span data-l="ru">а также Хургада</span><span data-l="en">also Hurghada</span></div></div>
+    <div class="card" style="background-image:url(img/kl.jpg)"><div><b data-l="uz">Malayziya</b><b data-l="ru">Малайзия</b><b data-l="en">Malaysia</b><span data-l="uz">Kuala-Lumpur, Langkavi</span><span data-l="ru">Куала-Лумпур, Лангкави</span><span data-l="en">Kuala Lumpur, Langkawi</span></div></div>
+    <div class="card" style="background-image:url(img/halong.jpg)"><div><b data-l="uz">Vyetnam</b><b data-l="ru">Вьетнам</b><b data-l="en">Vietnam</b><span data-l="uz">Halong, Nyachang, Fukuok</span><span data-l="ru">Халонг, Нячанг, Фукуок</span><span data-l="en">Ha Long, Nha Trang, Phu Quoc</span></div></div>
   </div>
   <p class="more" data-l="uz">Va boshqa davlatlar — so'rovingiz bo'yicha tur tanlab beramiz.</p>
   <p class="more" data-l="ru">И другие страны — подберём тур по вашему запросу.</p>
+  <p class="more" data-l="en">And other countries — we will find a tour on request.</p>
 </section>
 
 <section id="nega">
-  <h2 data-l="uz">Nega Auren Tour</h2><h2 data-l="ru">Почему Auren Tour</h2>
+  <h2 data-l="uz">Nega Auren Tour</h2><h2 data-l="ru">Почему Auren Tour</h2><h2 data-l="en">Why Auren Tour</h2>
   <p class="sub" data-l="uz">Sayohatni rejalashtirishni oson qilamiz.</p>
   <p class="sub" data-l="ru">Делаем планирование поездки простым.</p>
+  <p class="sub" data-l="en">We make trip planning simple.</p>
   <div class="why">
-    <div><span class="ic">1</span><b data-l="uz">Turoperator narxlari</b><b data-l="ru">Цены туроператоров</b><p data-l="uz">Bir nechta operator narxlarini solishtirib, eng qulayini taklif qilamiz.</p><p data-l="ru">Сравниваем цены нескольких операторов и предлагаем выгодный вариант.</p></div>
-    <div><span class="ic">2</span><b data-l="uz">Hammasi bitta paketda</b><b data-l="ru">Всё в одном пакете</b><p data-l="uz">Aviachipta, mehmonxona, transfer va sug'urta.</p><p data-l="ru">Авиабилет, отель, трансфер и страховка.</p></div>
-    <div><span class="ic">3</span><b data-l="uz">Shartnoma asosida</b><b data-l="ru">По договору</b><p data-l="uz">Har bir tur yozma shartnoma bilan rasmiylashtiriladi.</p><p data-l="ru">Каждый тур оформляется письменным договором.</p></div>
-    <div><span class="ic">4</span><b data-l="uz">Sayohat davomida aloqa</b><b data-l="ru">На связи в поездке</b><p data-l="uz">Savol tug'ilsa, telefon orqali yordam beramiz.</p><p data-l="ru">Возник вопрос — поможем по телефону.</p></div>
+    <div><span class="ic">1</span><b data-l="uz">Turoperator narxlari</b><b data-l="ru">Цены туроператоров</b><b data-l="en">Tour operator prices</b><p data-l="uz">Bir nechta operator narxlarini solishtirib, eng qulayini taklif qilamiz.</p><p data-l="ru">Сравниваем цены нескольких операторов и предлагаем выгодный вариант.</p><p data-l="en">We compare several operators and offer the best deal.</p></div>
+    <div><span class="ic">2</span><b data-l="uz">Hammasi bitta paketda</b><b data-l="ru">Всё в одном пакете</b><b data-l="en">All in one package</b><p data-l="uz">Aviachipta, mehmonxona, transfer va sug'urta.</p><p data-l="ru">Авиабилет, отель, трансфер и страховка.</p><p data-l="en">Flights, hotel, transfer and insurance.</p></div>
+    <div><span class="ic">3</span><b data-l="uz">Shartnoma asosida</b><b data-l="ru">По договору</b><b data-l="en">Under contract</b><p data-l="uz">Har bir tur yozma shartnoma bilan rasmiylashtiriladi.</p><p data-l="ru">Каждый тур оформляется письменным договором.</p><p data-l="en">Every tour is backed by a written contract.</p></div>
+    <div><span class="ic">4</span><b data-l="uz">Sayohat davomida aloqa</b><b data-l="ru">На связи в поездке</b><b data-l="en">Support during your trip</b><p data-l="uz">Savol tug'ilsa, telefon orqali yordam beramiz.</p><p data-l="ru">Возник вопрос — поможем по телефону.</p><p data-l="en">Any question — we help by phone.</p></div>
   </div>
 </section>
 
 <section id="aloqa">
-  <h2 data-l="uz">Aloqa va turagent ma'lumotlari</h2><h2 data-l="ru">Контакты и сведения о турагенте</h2>
+  <h2 data-l="uz">Aloqa va turagent ma'lumotlari</h2><h2 data-l="ru">Контакты и сведения о турагенте</h2><h2 data-l="en">Contacts and travel agent details</h2>
   <p class="sub" data-l="uz">Turizm to'g'risidagi qonunchilik bo'yicha e'lon qilinadigan ma'lumotlar.</p>
   <p class="sub" data-l="ru">Сведения, раскрываемые по законодательству о туризме.</p>
+  <p class="sub" data-l="en">Information disclosed under tourism legislation.</p>
   <div class="contact">
     <div class="box"><table>
-      <tr><td><span data-l="uz">Tadbirkor</span><span data-l="ru">Предприниматель</span></td><td><span data-l="uz">YaTT</span><span data-l="ru">ИП</span> MAMASOLIYEV ZOXIRBEK KOMILJON O'G'LI</td></tr>
-      <tr><td><span data-l="uz">Savdo belgisi</span><span data-l="ru">Торговое наименование</span></td><td>Auren Tour</td></tr>
-      <tr><td><span data-l="uz">Davlat ro'yxatidan o'tgan</span><span data-l="ru">Госрегистрация</span></td><td>03.12.2026, № 8158983</td></tr>
-      <tr><td><span data-l="uz">Litsenziya</span><span data-l="ru">Лицензия</span></td><td><span data-l="uz">rasmiylashtirilmoqda</span><span data-l="ru">в оформлении</span></td></tr>
-      <tr><td><span data-l="uz">Manzil</span><span data-l="ru">Адрес</span></td><td><span data-l="uz">Toshkent sh., Mirobod t., Nukus ko'chasi, 89-uy</span><span data-l="ru">г. Ташкент, Мирабадский р-н, ул. Нукус, 89</span></td></tr>
-      <tr><td><span data-l="uz">Ish vaqti</span><span data-l="ru">Режим работы</span></td><td><span data-l="uz">Du–Sha, 9:00–18:00</span><span data-l="ru">Пн–Сб, 9:00–18:00</span></td></tr>
-      <tr><td><span data-l="uz">Telefon</span><span data-l="ru">Телефон</span></td><td><a href="tel:+998993706040">+998 99 370 60 40</a></td></tr>
+      <tr><td><span data-l="uz">Tadbirkor</span><span data-l="ru">Предприниматель</span><span data-l="en">Entrepreneur</span></td><td><span data-l="uz">YaTT</span><span data-l="ru">ИП</span><span data-l="en">Sole proprietor</span> MAMASOLIYEV ZOXIRBEK KOMILJON O'G'LI</td></tr>
+      <tr><td><span data-l="uz">Savdo belgisi</span><span data-l="ru">Торговое наименование</span><span data-l="en">Trade name</span></td><td>Auren Tour</td></tr>
+      <tr><td><span data-l="uz">Davlat ro'yxatidan o'tgan</span><span data-l="ru">Госрегистрация</span><span data-l="en">State registration</span></td><td>03.12.2026, № 8158983</td></tr>
+      <tr><td><span data-l="uz">Litsenziya</span><span data-l="ru">Лицензия</span><span data-l="en">License</span></td><td><span data-l="uz">rasmiylashtirilmoqda</span><span data-l="ru">в оформлении</span><span data-l="en">in progress</span></td></tr>
+      <tr><td><span data-l="uz">Manzil</span><span data-l="ru">Адрес</span><span data-l="en">Address</span></td><td><span data-l="uz">Toshkent sh., Mirobod t., Nukus ko'chasi, 89-uy</span><span data-l="ru">г. Ташкент, Мирабадский р-н, ул. Нукус, 89</span><span data-l="en">89 Nukus St., Mirabad district, Tashkent</span></td></tr>
+      <tr><td><span data-l="uz">Ish vaqti</span><span data-l="ru">Режим работы</span><span data-l="en">Working hours</span></td><td><span data-l="uz">Du–Sha, 9:00–18:00</span><span data-l="ru">Пн–Сб, 9:00–18:00</span><span data-l="en">Mon–Sat, 9:00–18:00</span></td></tr>
+      <tr><td><span data-l="uz">Telefon</span><span data-l="ru">Телефон</span><span data-l="en">Phone</span></td><td><a href="tel:+998993706040">+998 99 370 60 40</a></td></tr>
     </table></div>
     <div class="call">
-      <h3 data-l="uz">Turingizni tanlab beramiz</h3><h3 data-l="ru">Подберём ваш тур</h3>
+      <h3 data-l="uz">Turingizni tanlab beramiz</h3><h3 data-l="ru">Подберём ваш тур</h3><h3 data-l="en">We will find your tour</h3>
       <p data-l="uz">Sana, kishilar soni va byudjetni ayting — operatorlar narxini solishtirib, variantlar yuboramiz.</p>
       <p data-l="ru">Назовите даты, количество человек и бюджет — сравним цены операторов и пришлём варианты.</p>
-      <a class="btn" href="tel:+998993706040"><span data-l="uz">Qo'ng'iroq qilish</span><span data-l="ru">Позвонить</span></a>
+      <p data-l="en">Tell us your dates, number of travellers and budget — we will compare operator prices and send options.</p>
+      <a class="btn" href="tel:+998993706040"><span data-l="uz">Qo'ng'iroq qilish</span><span data-l="ru">Позвонить</span><span data-l="en">Call us</span></a>
     </div>
   </div>
 </section>
 
 <footer>
   © 2026 Auren Tour
-  <details><summary data-l="uz">Rasmlar manbasi</summary><summary data-l="ru">Источники фото</summary>
+  <details><summary><span data-l="uz">Rasmlar manbasi</span><span data-l="ru">Источники фото</span><span data-l="en">Photo credits</span></summary>
   Wikimedia Commons:
   <a href="https://commons.wikimedia.org/wiki/File:Isla_Phi_Phi_Lay,_Tailandia,_2013-08-19,_DD_04.JPG">Diego Delso</a> (CC BY-SA 3.0) ·
   <a href="https://commons.wikimedia.org/wiki/File:Phuket_-_Kata_Beach_001.jpg">ADwarf</a> (Public domain) ·
@@ -159,7 +166,7 @@
   </details>
 </footer>
 <script>
-function L(l){document.body.className=l;document.getElementById('b-uz').className=l=='uz'?'on':'';document.getElementById('b-ru').className=l=='ru'?'on':'';document.documentElement.lang=l;}
+function L(l){document.body.className=l;['uz','ru','en'].forEach(x=>document.getElementById('b-'+x).className=x==l?'on':'');document.documentElement.lang=l;}
 </script>
 </body>
 </html>
