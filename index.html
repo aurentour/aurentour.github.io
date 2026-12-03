@@ -42,6 +42,18 @@
   .card b { font-size:1.15rem; display:block; }
   .card span { font-size:.9rem; opacity:.95; }
   .more { margin-top:16px; color:var(--muted); }
+  .card { cursor:pointer; }
+  .card em { position:absolute; top:12px; right:12px; background:var(--gold); color:#fff; font-style:normal; font-weight:600; font-size:.85rem; padding:5px 12px; border-radius:20px; box-shadow:0 2px 8px rgba(0,0,0,.2); }
+  .card.sel { outline:4px solid var(--gold); }
+
+  .bron { background:var(--mint); border:1px solid var(--line); border-radius:16px; padding:24px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+  .bron label { display:flex; flex-direction:column; font-size:.9rem; color:var(--muted); gap:4px; }
+  .bron input, .bron select, .bron textarea { font:inherit; padding:10px 12px; border:1px solid #b9dcc6; border-radius:10px; background:#fff; color:var(--ink); }
+  .bron .wide { grid-column:1/-1; }
+  .bron button { grid-column:1/-1; justify-self:start; background:var(--green); color:#fff; border:0; border-radius:30px; padding:13px 30px; font:inherit; font-weight:600; cursor:pointer; }
+  .bron button:disabled { opacity:.6; }
+  .hp { position:absolute; left:-9999px; }
+  #ok { display:none; background:var(--green); color:#fff; border-radius:16px; padding:24px; font-size:1.1rem; }
 
   .why { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
   .why div { background:var(--mint); border:1px solid var(--line); border-radius:14px; padding:20px; }
@@ -71,6 +83,7 @@
   <a class="logo" href="#"><i></i>Auren&nbsp;<b>Tour</b></a>
   <div class="links">
     <a href="#yonalish"><span data-l="uz">Yo'nalishlar</span><span data-l="ru">Направления</span><span data-l="en">Destinations</span></a>
+    <a href="#bron"><span data-l="uz">Bron qilish</span><span data-l="ru">Бронирование</span><span data-l="en">Book</span></a>
     <a href="#nega"><span data-l="uz">Nega biz</span><span data-l="ru">Почему мы</span><span data-l="en">Why us</span></a>
     <a href="#aloqa"><span data-l="uz">Aloqa</span><span data-l="ru">Контакты</span><span data-l="en">Contacts</span></a>
   </div>
@@ -109,6 +122,25 @@
   <p class="more" data-l="uz">Va boshqa davlatlar — so'rovingiz bo'yicha tur tanlab beramiz.</p>
   <p class="more" data-l="ru">И другие страны — подберём тур по вашему запросу.</p>
   <p class="more" data-l="en">And other countries — we will find a tour on request.</p>
+</section>
+
+<section id="bron">
+  <h2 data-l="uz">Bron qilish</h2><h2 data-l="ru">Бронирование</h2><h2 data-l="en">Book a tour</h2>
+  <p class="sub" data-l="uz">Yo'nalishni tanlang, sanani yozing — operatorlar narxini solishtirib, siz bilan bog'lanamiz.</p>
+  <p class="sub" data-l="ru">Выберите направление и даты — сравним цены операторов и свяжемся с вами.</p>
+  <p class="sub" data-l="en">Choose a destination and dates — we will compare operator prices and contact you.</p>
+  <form class="bron" id="fb">
+    <label><span data-l="uz">Yo'nalish</span><span data-l="ru">Направление</span><span data-l="en">Destination</span><select name="yon" id="yon"></select></label>
+    <label><span data-l="uz">Uchish sanasi</span><span data-l="ru">Дата вылета</span><span data-l="en">Departure date</span><input type="date" name="sana"></label>
+    <label><span data-l="uz">Tunlar</span><span data-l="ru">Ночей</span><span data-l="en">Nights</span><input type="number" name="tun" min="1" max="30" value="7"></label>
+    <label><span data-l="uz">Kishilar</span><span data-l="ru">Человек</span><span data-l="en">Travellers</span><input type="text" name="kishi" value="2" placeholder="2 + 1 bola"></label>
+    <label><span data-l="uz">Ismingiz *</span><span data-l="ru">Ваше имя *</span><span data-l="en">Your name *</span><input type="text" name="ism" required maxlength="80"></label>
+    <label><span data-l="uz">Telefon *</span><span data-l="ru">Телефон *</span><span data-l="en">Phone *</span><input type="tel" name="tel" required maxlength="30" placeholder="+998"></label>
+    <label class="wide"><span data-l="uz">Izoh (byudjet, mehmonxona, bolalar yoshi)</span><span data-l="ru">Комментарий (бюджет, отель, возраст детей)</span><span data-l="en">Comment (budget, hotel, children's ages)</span><textarea name="izoh" rows="2" maxlength="300"></textarea></label>
+    <input class="hp" name="w" tabindex="-1" autocomplete="off">
+    <button type="submit"><span data-l="uz">So'rov yuborish</span><span data-l="ru">Отправить заявку</span><span data-l="en">Send request</span></button>
+  </form>
+  <div id="ok"><span data-l="uz">Rahmat! So'rovingiz qabul qilindi — tez orada qo'ng'iroq qilamiz.</span><span data-l="ru">Спасибо! Заявка принята — скоро перезвоним.</span><span data-l="en">Thank you! Your request is received — we will call you soon.</span></div>
 </section>
 
 <section id="nega">
@@ -166,7 +198,23 @@
   </details>
 </footer>
 <script>
-function L(l){document.body.className=l;['uz','ru','en'].forEach(x=>document.getElementById('b-'+x).className=x==l?'on':'');document.documentElement.lang=l;}
+var API='https://script.google.com/macros/s/AKfycbzRZgDhkTuAX9hoHCVVjG8YuacHRy3iNgCDEiJqGDSrrWzlH-cCMSVu-d-6uHHAmOfq/exec';
+var cards=[].slice.call(document.querySelectorAll('.card')), sel=document.getElementById('yon');
+var BTN={uz:'Bron qilish',ru:'Забронировать',en:'Book'}, OTHER={uz:'Boshqa yo\'nalish',ru:'Другое направление',en:'Other destination'};
+cards.forEach(function(c,i){var e=document.createElement('em');c.appendChild(e);c.onclick=function(){pick(i);};});
+function cur(){return document.body.className||'uz';}
+function opts(){var l=cur(),v=sel.selectedIndex;sel.innerHTML='';
+  cards.forEach(function(c,i){var o=document.createElement('option');o.value=c.querySelector('b[data-l="uz"]').textContent;o.textContent=c.querySelector('b[data-l="'+l+'"]').textContent;sel.appendChild(o);c.querySelector('em').textContent=BTN[l];});
+  var o=document.createElement('option');o.value='Boshqa';o.textContent=OTHER[l];sel.appendChild(o);if(v>=0)sel.selectedIndex=v;mark();}
+function mark(){cards.forEach(function(c,i){c.classList.toggle('sel',i==sel.selectedIndex);});}
+function pick(i){sel.selectedIndex=i;mark();document.getElementById('bron').scrollIntoView({behavior:'smooth'});}
+sel.onchange=mark;
+function L(l){document.body.className=l;['uz','ru','en'].forEach(x=>document.getElementById('b-'+x).className=x==l?'on':'');document.documentElement.lang=l;opts();}
+opts();
+document.getElementById('fb').onsubmit=function(ev){ev.preventDefault();var f=this,b=f.querySelector('button'),d=new URLSearchParams(new FormData(f));
+  d.append('f','bron');d.append('til',cur());b.disabled=true;
+  fetch(API,{method:'POST',mode:'no-cors',body:d}).then(function(){f.style.display='none';document.getElementById('ok').style.display='block';})
+  .catch(function(){b.disabled=false;alert('Xatolik / Ошибка / Error: +998 99 370 60 40');});};
 </script>
 </body>
 </html>
